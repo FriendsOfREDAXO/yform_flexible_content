@@ -1,5 +1,16 @@
 # YForm flexible content
 
+> [!CAUTION]
+> **Dieses Repository ist archiviert und wird nicht weiterentwickelt.**
+>
+> Bei einer Prüfung wurden schwerwiegende Sicherheitsprobleme im Backend gefunden (u. a. beim Feldtyp `sql`). Angemeldete Backend-Nutzer könnten darüber ihre Rechte ausweiten. Da das AddOn nie veröffentlicht wurde und nicht mehr gepflegt wird, haben wir es aus Sicherheitsgründen archiviert statt es zu reparieren.
+>
+> **Bitte nicht einsetzen.** Wer das AddOn aus diesem Repository installiert hat, sollte es deinstallieren und entfernen.
+>
+> ---
+>
+> **This repository is archived and no longer maintained.** A review found serious security issues in the backend (including the `sql` field type) that could allow logged-in backend users to escalate their privileges. As the add-on was never released and is unmaintained, it has been archived for security reasons instead of being fixed. **Do not use it.** If you installed it from this repository, please uninstall and remove it.
+
 ## :construction: Das Addon befindet sich noch in der Entwicklung und ist noch nicht für den produktiven Einsatz geeignet.
 
 Das Addon fügt flexible Inhalte für YForm hinzu. 
